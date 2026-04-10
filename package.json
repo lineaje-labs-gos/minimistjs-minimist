@@ -1,6 +1,6 @@
 {
   "name": "minimist",
-  "version": "1.2.0",
+  "version": "1.2.0-lineaje-01",
   "description": "parse argument options",
   "main": "index.js",
   "devDependencies": {
@@ -27,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/substack/minimist.git"
+    "url": "https://github.com/lineaje-labs-gos/minimistjs-minimist"
   },
   "homepage": "https://github.com/substack/minimist",
   "keywords": [
@@ -41,5 +41,11 @@
     "email": "mail@substack.net",
     "url": "http://substack.net"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ]
 }
